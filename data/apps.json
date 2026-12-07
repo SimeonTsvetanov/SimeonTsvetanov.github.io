@@ -8,8 +8,8 @@
       "url": "https://simeontsvetanov.github.io/teamsync-random-team-generator/",
       "repo": "https://github.com/SimeonTsvetanov/teamsync-random-team-generator",
       "type": "standard",
-      "status": "live v1.0.2",
-      "forge": "0.16.0",
+      "status": "live v1.0.4 (mini-app package since 1.0.3)",
+      "forge": "0.21.0",
       "started": "2026-11-05",
       "notes": "First app built through the forge; replaces the old SimeonTsvetanov/TeamSync."
     },
@@ -32,10 +32,22 @@
       "url": "https://simeontsvetanov.github.io/GG-counter/",
       "repo": "https://github.com/SimeonTsvetanov/GG-counter",
       "type": "standard",
-      "status": "live — migrating into the forge",
-      "forge": "",
+      "status": "live v1.2.4 (migrated 2026-11-19; mini-app package since 1.2.4)",
+      "forge": "0.27.0",
       "started": "2026-11-19",
-      "notes": "First /migrate-app case. Level 2 (React stays). URL path /GG-counter/ differs from the app id by decision."
+      "notes": "First /migrate-app case. Level 2 (React, Radix, Tailwind 4), English + Bulgarian, no MCP. URL path /GG-counter/ differs from the app id by decision. Manifest id kept: gg-counter-pwa-v1 (pwa-check --manifest-id). Removal of the pre-forge storage keys not before 2026-12-19."
+    },
+    {
+      "id": "quizzard",
+      "name": "Quizmage",
+      "tagline": "The Quiz Toolkit",
+      "url": "https://quizmage.com/",
+      "repo": "https://github.com/SimeonTsvetanov/Quizzard",
+      "type": "standard",
+      "status": "live v0.54.0 (2026-12-07): renamed from Quizzard, own domain; Teams, Scores, Answer sheet, Quiz creator (AI quizzes, heroes, tiebreak, music pack)",
+      "forge": "0.28.0",
+      "started": "2026-11-22",
+      "notes": "Suite: one PWA shell with mini-apps behind a mount contract, all in its own repo (miniapps/teams, miniapps/scores, miniapps/sheet) with their own storage areas; quiz creator next. Named Quizzard and served at simeontsvetanov.github.io/Quizzard/ until 0.54.0 (that address answers 301); the id, storage keys and repo keep the old name. Old code in branch legacy-2025. Research: docs/RESEARCH-QUIZZARD-2026-11-22.md."
     }
   ]
 }

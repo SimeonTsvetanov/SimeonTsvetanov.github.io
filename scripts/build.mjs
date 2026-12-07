@@ -188,9 +188,9 @@ User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
 
-# Hub sitemap + one line per app sitemap (absolute URLs)
+# Hub sitemap + one line per app sitemap on this host (absolute URLs); an app on its own domain has its own robots.txt
 Sitemap: ${SITE}/sitemap.xml
-${apps.map((a) => `Sitemap: ${new URL("sitemap.xml", a.url.endsWith("/") ? a.url : `${a.url}/`).href}`).join("\n")}
+${apps.filter((a) => a.url.startsWith(`${SITE}/`)).map((a) => `Sitemap: ${new URL("sitemap.xml", a.url.endsWith("/") ? a.url : `${a.url}/`).href}`).join("\n")}
 `;
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
